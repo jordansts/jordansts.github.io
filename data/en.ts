@@ -60,7 +60,7 @@ export const en: Textos = {
     copiar: "Copy",
     copiado: "Copied!",
     formacao: [
-      ["B.Sc. in Information Systems", "Federal University of Sergipe, since 2020 (in progress)"],
+      ["B.Sc. in Information Systems", "Federal University of Sergipe (in progress)"],
       ["Technical degree in Systems Development", "SENAI, 2018–2019"],
       ["Advanced English (C1)", "EF SET English Certificate"],
       ["Scrum Foundation Professional Certificate", "CertiProf"],

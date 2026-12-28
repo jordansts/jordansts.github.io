@@ -96,7 +96,7 @@ const projetos = [
 ];
 
 const formacao = [
-  ["Bacharelado em Sistemas de Informação", "Universidade Federal de Sergipe, desde 2020 (em andamento)"],
+  ["Bacharelado em Sistemas de Informação", "Universidade Federal de Sergipe (em andamento)"],
   ["Técnico em Desenvolvimento de Sistemas", "SENAI, 2018–2019"],
   ["Inglês avançado (C1)", "EF SET English Certificate"],
   ["Scrum Foundation Professional Certificate", "CertiProf"],
