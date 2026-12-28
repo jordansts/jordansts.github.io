@@ -1,9 +1,10 @@
-<h1 align="center"> Avaliação 4 - UFS/DCOMP - T08/Grupo C<h1>
-<p align="center">Programação funcional em Elm<p/>
-<h3>Integrantes:<h3/>
-  <p>Jordan Santos de Jesus<p/>
-  <p>Ádrian dos Santos Gama<p/>
-  <p>Rafael Lauton Santos de Oliveira<p/>
-<h3>Link do projeto:<h3/>
-  <a href="http://projetoelmufs.epizy.com/">Site</a>
-<h6>As aplicações aqui desenvolvidas têm apenas finalidade acadêmica, não utilize algumas das aplicações para outras finalidades.<h6/>
+# Portfólio
+
+Next.js (exportação estática) + TypeScript. O conteúdo fica em `data/content.ts`.
+
+    npm install
+    npm run dev     # http://localhost:3000
+    npm run build   # gera ./out
+
+Publicação: o workflow em `.github/workflows/deploy.yml` publica no GitHub Pages
+a cada push em `master` (em Settings > Pages, Source = "GitHub Actions").
