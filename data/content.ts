@@ -6,17 +6,6 @@ export const contato = {
 
 export const filtros = ["React", "React Native", "Next.js", "Angular", "C#/.NET", "NestJS", "PostgreSQL"];
 
-export const tecnologias = [
-  "React / Next.js",
-  "React Native",
-  "TypeScript",
-  "Node.js / NestJS",
-  "C# / .NET",
-  "PostgreSQL",
-  "MongoDB / Redis",
-  "Docker / Kubernetes",
-];
-
 const experiencia = [
   {
     periodo: "nov 2024 – jul 2026",
@@ -50,38 +39,10 @@ const experiencia = [
 
 const destaque = {
   nome: "JetGo",
-  resumo: "CRM e atendimento omnichannel",
   texto:
-    "Trabalhei na plataforma na JetSales, do microsserviço ao aplicativo. Abaixo, o caminho de uma mensagem.",
+    "CRM e atendimento omnichannel por WhatsApp. Desenvolvi os microsserviços e contribuí com a web e o aplicativo, publicado na Play Store e na App Store.",
+  tec: "React · React Native · NestJS · RabbitMQ · PostgreSQL · Redis · Kubernetes",
 };
-
-const fluxo = [
-  {
-    nome: "WhatsApp",
-    texto: "A mensagem do cliente chega por integrações oficiais e não oficiais do WhatsApp.",
-    tec: "Gupshup · Notificame · Baileys · whatsmeow",
-  },
-  {
-    nome: "Serviços",
-    texto: "Microsserviços recebem webhooks e expõem as APIs REST da plataforma.",
-    tec: "Node.js · NestJS · Express · Prisma",
-  },
-  {
-    nome: "Fila",
-    texto: "Os eventos passam por mensageria para serem processados entre os serviços.",
-    tec: "RabbitMQ",
-  },
-  {
-    nome: "Dados",
-    texto: "Atendimentos e dados de CRM ficam em bancos relacionais e de documentos, com Redis de apoio.",
-    tec: "PostgreSQL · MongoDB · Redis",
-  },
-  {
-    nome: "Atendente",
-    texto: "A conversa aparece em tempo real na web e no app, que ajudei a publicar na Play Store e na App Store.",
-    tec: "WebSockets · React · React Native",
-  },
-];
 
 const projetos = [
   {
@@ -143,12 +104,12 @@ const formacao = [
 
 export const pt = {
   lang: "pt-BR",
-  nav: { links: ["Sobre", "Experiência", "Projetos", "Contato"], inicio: "Início", secoes: "Seções", outroIdioma: ["EN", "/en", "English version"] },
+  nav: { links: ["Sobre", "Experiência", "Projetos", "Contato"], inicio: "Início", secoes: "Seções", outroIdioma: ["English", "/en", "View in English"] },
   capa: {
     ola: "Olá, meu nome é",
     lema: "Construo da interface ao banco de dados.",
     apresentacao: [
-      "Sou desenvolvedor full stack em Sergipe, trabalhando remoto. Há 6 anos crio e evoluo produtos web e mobile com React, Node.js e .NET. Meu trabalho mais recente foi no ",
+      "Desenvolvedor full stack em Sergipe, remoto, com 6 anos em produtos web e mobile usando React, Node.js e .NET. Último projeto: ",
       ", uma plataforma de atendimento e CRM.",
     ],
     projetos: "Ver projetos",
@@ -158,9 +119,8 @@ export const pt = {
   sobre: {
     titulo: "Sobre mim",
     paragrafos: [
-      "Comecei no curso técnico em Desenvolvimento de Sistemas do SENAI, em 2018, e sigo cursando Sistemas de Informação na Universidade Federal de Sergipe.",
-      "De lá para cá trabalhei em produtos de agronegócio, saúde e atendimento, inclusive em inglês com uma equipe canadense.",
-      "Tecnologias com que tenho trabalhado:",
+      "Comecei pelo curso técnico do SENAI, em 2018, e curso Sistemas de Informação na Universidade Federal de Sergipe.",
+      "Já trabalhei com agronegócio, saúde e atendimento, inclusive em inglês com uma equipe canadense.",
     ],
     foto: "Foto de Jordan",
   },
@@ -172,17 +132,16 @@ export const pt = {
     filtrar: "Filtrar projetos por tecnologia",
     todos: "Todos",
     destaque,
-    fluxo,
     lista: projetos,
   },
   contato: {
     titulo: "Contato",
     grande: "Vamos conversar?",
-    texto: "Para vagas, projetos ou dúvidas, o caminho mais direto é o e-mail.",
-    botao: "Enviar e-mail",
+    email: "Enviar e-mail",
+    copiar: "Copiar",
+    copiado: "Copiado!",
     formacao,
   },
-  credito: "Design adaptado do v4 de Brittany Chiang",
 };
 
 export type Textos = typeof pt;

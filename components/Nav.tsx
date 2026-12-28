@@ -52,6 +52,10 @@ export default function Nav({ t }: { t: Textos["nav"] }) {
           ))}
         </ol>
         <a className="idioma" href={destino} aria-label={rotulo}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
+          </svg>
           {idioma}
         </a>
       </nav>

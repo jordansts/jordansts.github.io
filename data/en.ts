@@ -2,12 +2,12 @@ import type { Textos } from "./content";
 
 export const en: Textos = {
   lang: "en",
-  nav: { links: ["About", "Experience", "Projects", "Contact"], inicio: "Home", secoes: "Sections", outroIdioma: ["PT", "/", "Versão em português"] },
+  nav: { links: ["About", "Experience", "Projects", "Contact"], inicio: "Home", secoes: "Sections", outroIdioma: ["Português", "/", "Ver em português"] },
   capa: {
     ola: "Hi, my name is",
     lema: "I build from the interface to the database.",
     apresentacao: [
-      "I'm a full stack developer from Sergipe, Brazil, working remotely. For 6 years I've been building web and mobile products with React, Node.js and .NET. My most recent work was on ",
+      "Full stack developer from Sergipe, Brazil, working remotely, with 6 years building web and mobile products with React, Node.js and .NET. Latest project: ",
       ", a customer service and CRM platform.",
     ],
     projetos: "See projects",
@@ -17,9 +17,8 @@ export const en: Textos = {
   sobre: {
     titulo: "About me",
     paragrafos: [
-      "I started with a technical degree in Systems Development at SENAI in 2018, and I'm studying Information Systems at the Federal University of Sergipe.",
-      "Since then I've worked on agribusiness, healthcare and customer service products, including in English with a Canadian team.",
-      "Technologies I've been working with:",
+      "I started with a technical degree at SENAI in 2018, and I'm studying Information Systems at the Federal University of Sergipe.",
+      "I've worked in agribusiness, healthcare and customer service, including in English with a Canadian team.",
     ],
     foto: "Photo of Jordan",
   },
@@ -40,16 +39,9 @@ export const en: Textos = {
     todos: "All",
     destaque: {
       nome: "JetGo",
-      resumo: "Omnichannel CRM and customer service",
-      texto: "I worked on the platform at JetSales, from the microservice to the app. Below is the path a message takes.",
+      texto: "Omnichannel CRM and customer service over WhatsApp. I built the microservices and contributed to the web and mobile app, published on the Play Store and App Store.",
+      tec: "React · React Native · NestJS · RabbitMQ · PostgreSQL · Redis · Kubernetes",
     },
-    fluxo: [
-      { nome: "WhatsApp", texto: "The customer's message arrives through official and unofficial WhatsApp integrations.", tec: "Gupshup · Notificame · Baileys · whatsmeow" },
-      { nome: "Services", texto: "Microservices receive webhooks and expose the platform's REST APIs.", tec: "Node.js · NestJS · Express · Prisma" },
-      { nome: "Queue", texto: "Events go through messaging to be processed across services.", tec: "RabbitMQ" },
-      { nome: "Data", texto: "Conversations and CRM data live in relational and document databases, with Redis in support.", tec: "PostgreSQL · MongoDB · Redis" },
-      { nome: "Agent", texto: "The conversation shows up in real time on the web and in the app, which I helped publish on the Play Store and App Store.", tec: "WebSockets · React · React Native" },
-    ],
     lista: [
       { nome: "Progerar / Zoetis", area: "Agribusiness", texto: "Registration and tracking of bovine artificial insemination, with an emphasis on reports and corporate workflows.", stack: ["React", "C#/.NET", "PostgreSQL", "AWS", "Docker"] },
       { nome: "Atento", area: "Customer service", texto: "Compression and analysis of telemarketing audio, with transcription and AI applied to service quality assessment.", stack: ["C#/.NET", "Next.js", "FFmpeg", "Tesseract", "PostgreSQL", "AWS"] },
@@ -64,8 +56,9 @@ export const en: Textos = {
   contato: {
     titulo: "Contact",
     grande: "Shall we talk?",
-    texto: "For jobs, projects or questions, email is the most direct way.",
-    botao: "Send email",
+    email: "Send email",
+    copiar: "Copy",
+    copiado: "Copied!",
     formacao: [
       ["B.Sc. in Information Systems", "Federal University of Sergipe, since 2020 (in progress)"],
       ["Technical degree in Systems Development", "SENAI, 2018–2019"],
@@ -73,5 +66,4 @@ export const en: Textos = {
       ["Scrum Foundation Professional Certificate", "CertiProf"],
     ],
   },
-  credito: "Design adapted from Brittany Chiang's v4",
 };

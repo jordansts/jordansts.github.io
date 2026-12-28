@@ -1,15 +1,17 @@
+import Animar from "@/components/Animar";
 import Carrossel from "@/components/Carrossel";
+import CopiarEmail from "@/components/CopiarEmail";
 import Experiencia from "@/components/Experiencia";
-import Fluxo from "@/components/Fluxo";
 import Icone from "@/components/Icone";
 import Nav from "@/components/Nav";
 import Projetos from "@/components/Projetos";
-import { contato, tecnologias, type Textos } from "@/data/content";
+import { contato, type Textos } from "@/data/content";
 
 export default function Pagina({ t }: { t: Textos }) {
   return (
     <>
       <Nav t={t.nav} />
+      <Animar />
 
       <ul className="lateral esquerda">
         <li>
@@ -23,13 +25,13 @@ export default function Pagina({ t }: { t: Textos }) {
           </a>
         </li>
         <li>
-          <a href={`mailto:${contato.email}`} aria-label="E-mail">
+          <a href="#contato" aria-label="E-mail">
             <Icone nome="email" />
           </a>
         </li>
       </ul>
       <div className="lateral direita">
-        <a href={`mailto:${contato.email}`}>{contato.email}</a>
+        <a href="#contato">{contato.email}</a>
       </div>
 
       <main>
@@ -60,11 +62,6 @@ export default function Pagina({ t }: { t: Textos }) {
               {t.sobre.paragrafos.map((p) => (
                 <p key={p}>{p}</p>
               ))}
-              <ul className="habilidades">
-                {tecnologias.map((t) => (
-                  <li key={t}>{t}</li>
-                ))}
-              </ul>
             </div>
             <div className="retrato">
               <img src="/foto.png" alt={t.sobre.foto} width={300} height={300} />
@@ -83,10 +80,8 @@ export default function Pagina({ t }: { t: Textos }) {
           <article className="jetgo">
             <p className="chamada">{t.projetos.chamada}</p>
             <h3>{t.projetos.destaque.nome}</h3>
-            <p className="cartao">
-              {t.projetos.destaque.resumo}. {t.projetos.destaque.texto}
-            </p>
-            <Fluxo etapas={t.projetos.fluxo} />
+            <p className="cartao">{t.projetos.destaque.texto}</p>
+            <p className="stack">{t.projetos.destaque.tec}</p>
           </article>
 
           <Projetos t={t.projetos} />
@@ -95,10 +90,11 @@ export default function Pagina({ t }: { t: Textos }) {
         <section id="contato">
           <h2 className="titulo">{t.contato.titulo}</h2>
           <p className="grande">{t.contato.grande}</p>
-          <p>{t.contato.texto}</p>
-          <a className="botao" href={`mailto:${contato.email}`}>
-            {t.contato.botao}
+          <a className="botao principal" href={`https://mail.google.com/mail/?view=cm&fs=1&to=${contato.email}`} target="_blank" rel="noreferrer">
+            <Icone nome="email" />
+            {t.contato.email}
           </a>
+          <CopiarEmail email={contato.email} rotulos={[t.contato.copiar, t.contato.copiado]} />
           <ul className="formacao">
             {t.contato.formacao.map(([titulo, onde]) => (
               <li key={titulo}>
@@ -114,7 +110,6 @@ export default function Pagina({ t }: { t: Textos }) {
           <a href={contato.github}>GitHub</a>
           <a href={contato.linkedin}>LinkedIn</a>
         </p>
-        <a href="https://brittanychiang.com">{t.credito}</a>
       </footer>
     </>
   );
