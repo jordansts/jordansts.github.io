@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Fira_Code, Inter } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 
 const sans = Inter({ subsets: ["latin"], variable: "--sans" });
 const mono = Fira_Code({ subsets: ["latin"], variable: "--mono" });

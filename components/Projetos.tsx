@@ -1,24 +1,20 @@
 "use client";
 
 import { useState } from "react";
-import { filtros, projetos } from "@/data/content";
+import { filtros, type Textos } from "@/data/content";
 import Icone from "./Icone";
 
-const LIMITE = 6;
-
-export default function Projetos() {
+export default function Projetos({ t }: { t: Textos["projetos"] }) {
   const [filtro, setFiltro] = useState<string | null>(null);
-  const [todos, setTodos] = useState(false);
-  const filtrados = filtro ? projetos.filter((p) => p.stack.includes(filtro)) : projetos;
-  const visiveis = todos || filtro ? filtrados : filtrados.slice(0, LIMITE);
+  const visiveis = filtro ? t.lista.filter((p) => p.stack.includes(filtro)) : t.lista;
 
   return (
     <div className="outros">
-      <h3>Outros projetos</h3>
-      <div className="filtros" role="group" aria-label="Filtrar projetos por tecnologia">
+      <h3>{t.outros}</h3>
+      <div className="filtros" role="group" aria-label={t.filtrar}>
         {[null, ...filtros].map((f) => (
           <button key={f ?? "todos"} type="button" aria-pressed={filtro === f} onClick={() => setFiltro(f)}>
-            {f ?? "Todos"}
+            {f ?? t.todos}
           </button>
         ))}
       </div>
@@ -39,11 +35,6 @@ export default function Projetos() {
           </li>
         ))}
       </ul>
-      {!filtro && (
-        <button type="button" className="botao" aria-expanded={todos} onClick={() => setTodos(!todos)}>
-          {todos ? "Ver menos" : "Ver mais"}
-        </button>
-      )}
     </div>
   );
 }

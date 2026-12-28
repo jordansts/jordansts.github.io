@@ -4,7 +4,20 @@ export const contato = {
   linkedin: "https://www.linkedin.com/in/jordansts/",
 };
 
-export const experiencia = [
+export const filtros = ["React", "React Native", "Next.js", "Angular", "C#/.NET", "NestJS", "PostgreSQL"];
+
+export const tecnologias = [
+  "React / Next.js",
+  "React Native",
+  "TypeScript",
+  "Node.js / NestJS",
+  "C# / .NET",
+  "PostgreSQL",
+  "MongoDB / Redis",
+  "Docker / Kubernetes",
+];
+
+const experiencia = [
   {
     periodo: "nov 2024 – jul 2026",
     empresa: "JetSales Brasil",
@@ -34,16 +47,15 @@ export const experiencia = [
   },
 ];
 
-export const filtros = ["React", "React Native", "Next.js", "Angular", "C#/.NET", "NestJS", "PostgreSQL"];
 
-export const destaque = {
+const destaque = {
   nome: "JetGo",
   resumo: "CRM e atendimento omnichannel",
   texto:
-    "Trabalhei na plataforma na JetSales, do microsserviço ao aplicativo. Abaixo, o caminho de uma mensagem; clique em uma etapa.",
+    "Trabalhei na plataforma na JetSales, do microsserviço ao aplicativo. Abaixo, o caminho de uma mensagem.",
 };
 
-export const fluxo = [
+const fluxo = [
   {
     nome: "WhatsApp",
     texto: "A mensagem do cliente chega por integrações oficiais e não oficiais do WhatsApp.",
@@ -71,7 +83,7 @@ export const fluxo = [
   },
 ];
 
-export const projetos = [
+const projetos = [
   {
     nome: "Progerar / Zoetis",
     area: "Agronegócio",
@@ -122,20 +134,55 @@ export const projetos = [
   },
 ];
 
-export const formacao = [
+const formacao = [
   ["Bacharelado em Sistemas de Informação", "Universidade Federal de Sergipe, desde 2020 (em andamento)"],
   ["Técnico em Desenvolvimento de Sistemas", "SENAI, 2018–2019"],
   ["Inglês avançado (C1)", "EF SET English Certificate"],
   ["Scrum Foundation Professional Certificate", "CertiProf"],
 ];
 
-export const tecnologias = [
-  "React / Next.js",
-  "React Native",
-  "TypeScript",
-  "Node.js / NestJS",
-  "C# / .NET",
-  "PostgreSQL",
-  "MongoDB / Redis",
-  "Docker / Kubernetes",
-];
+export const pt = {
+  lang: "pt-BR",
+  nav: { links: ["Sobre", "Experiência", "Projetos", "Contato"], inicio: "Início", secoes: "Seções", outroIdioma: ["EN", "/en", "English version"] },
+  capa: {
+    ola: "Olá, meu nome é",
+    lema: "Construo da interface ao banco de dados.",
+    apresentacao: [
+      "Sou desenvolvedor full stack em Sergipe, trabalhando remoto. Há 6 anos crio e evoluo produtos web e mobile com React, Node.js e .NET. Meu trabalho mais recente foi no ",
+      ", uma plataforma de atendimento e CRM.",
+    ],
+    projetos: "Ver projetos",
+    curriculo: "Baixar currículo",
+    pdf: "/curriculo-jordan-santos.pdf",
+  },
+  sobre: {
+    titulo: "Sobre mim",
+    paragrafos: [
+      "Comecei no curso técnico em Desenvolvimento de Sistemas do SENAI, em 2018, e sigo cursando Sistemas de Informação na Universidade Federal de Sergipe.",
+      "De lá para cá trabalhei em produtos de agronegócio, saúde e atendimento, inclusive em inglês com uma equipe canadense.",
+      "Tecnologias com que tenho trabalhado:",
+    ],
+    foto: "Foto de Jordan",
+  },
+  experiencia: { titulo: "Onde trabalhei", itens: experiencia },
+  projetos: {
+    titulo: "Coisas que construí",
+    chamada: "Projeto em destaque",
+    outros: "Outros projetos",
+    filtrar: "Filtrar projetos por tecnologia",
+    todos: "Todos",
+    destaque,
+    fluxo,
+    lista: projetos,
+  },
+  contato: {
+    titulo: "Contato",
+    grande: "Vamos conversar?",
+    texto: "Para vagas, projetos ou dúvidas, o caminho mais direto é o e-mail.",
+    botao: "Enviar e-mail",
+    formacao,
+  },
+  credito: "Design adaptado do v4 de Brittany Chiang",
+};
+
+export type Textos = typeof pt;

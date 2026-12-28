@@ -2,15 +2,13 @@
 
 import { useEffect, useState } from "react";
 
-const links = [
-  ["sobre", "Sobre"],
-  ["experiencia", "Experiência"],
-  ["projetos", "Projetos"],
-  ["contato", "Contato"],
-];
+import type { Textos } from "@/data/content";
+
+const ids = ["sobre", "experiencia", "projetos", "contato"];
 
 /** Cabeçalho que some ao descer e volta ao subir; no celular vira menu lateral. */
-export default function Nav() {
+export default function Nav({ t }: { t: Textos["nav"] }) {
+  const [idioma, destino, rotulo] = t.outroIdioma;
   const [oculto, setOculto] = useState(false);
   const [rolado, setRolado] = useState(false);
   const [aberto, setAberto] = useState(false);
@@ -34,7 +32,7 @@ export default function Nav() {
 
   return (
     <header className="topo" data-oculto={oculto && !aberto} data-rolado={rolado}>
-      <a className="logo" href="#inicio" aria-label="Início">
+      <a className="logo" href="#inicio" aria-label={t.inicio}>
         <svg viewBox="0 0 84 96" aria-hidden="true">
           <polygon points="42,3 81,25.5 81,70.5 42,93 3,70.5 3,25.5" />
           <text x="42" y="62">J</text>
@@ -43,16 +41,19 @@ export default function Nav() {
       <button type="button" className="hamburguer" aria-expanded={aberto} aria-controls="menu" aria-label="Menu" onClick={() => setAberto(!aberto)}>
         <span />
       </button>
-      <nav id="menu" data-aberto={aberto} aria-label="Seções">
+      <nav id="menu" data-aberto={aberto} aria-label={t.secoes}>
         <ol>
-          {links.map(([id, nome]) => (
+          {ids.map((id, i) => (
             <li key={id}>
               <a href={`#${id}`} onClick={() => setAberto(false)}>
-                {nome}
+                {t.links[i]}
               </a>
             </li>
           ))}
         </ol>
+        <a className="idioma" href={destino} aria-label={rotulo}>
+          {idioma}
+        </a>
       </nav>
     </header>
   );
