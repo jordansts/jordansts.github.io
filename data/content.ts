@@ -40,15 +40,36 @@ export const destaque = {
   nome: "JetGo",
   resumo: "CRM e atendimento omnichannel",
   texto:
-    "Integrações oficiais e não oficiais com o WhatsApp, aplicações web e mobile, microsserviços, mensageria e comunicação em tempo real. Participei da publicação dos aplicativos na Play Store e na App Store.",
-  camadas: [
-    ["Interfaces", "React, React Native"],
-    ["Serviços", "Node.js, NestJS, Express, Prisma, WebSockets"],
-    ["WhatsApp", "Gupshup, Notificame, Baileys, whatsmeow"],
-    ["Mensageria e dados", "RabbitMQ, PostgreSQL, MongoDB, Redis"],
-    ["Infraestrutura", "Docker, Kubernetes, Oracle Cloud"],
-  ],
+    "Trabalhei na plataforma na JetSales, do microsserviço ao aplicativo. Abaixo, o caminho de uma mensagem; clique em uma etapa.",
 };
+
+export const fluxo = [
+  {
+    nome: "WhatsApp",
+    texto: "A mensagem do cliente chega por integrações oficiais e não oficiais do WhatsApp.",
+    tec: "Gupshup · Notificame · Baileys · whatsmeow",
+  },
+  {
+    nome: "Serviços",
+    texto: "Microsserviços recebem webhooks e expõem as APIs REST da plataforma.",
+    tec: "Node.js · NestJS · Express · Prisma",
+  },
+  {
+    nome: "Fila",
+    texto: "Os eventos passam por mensageria para serem processados entre os serviços.",
+    tec: "RabbitMQ",
+  },
+  {
+    nome: "Dados",
+    texto: "Atendimentos e dados de CRM ficam em bancos relacionais e de documentos, com Redis de apoio.",
+    tec: "PostgreSQL · MongoDB · Redis",
+  },
+  {
+    nome: "Atendente",
+    texto: "A conversa aparece em tempo real na web e no app, que ajudei a publicar na Play Store e na App Store.",
+    tec: "WebSockets · React · React Native",
+  },
+];
 
 export const projetos = [
   {
@@ -101,22 +122,20 @@ export const projetos = [
   },
 ];
 
-export const pessoais = [
-  {
-    nome: "CVX Alternative Controls",
-    texto: "Movimentação analógica relativa à câmera para Resident Evil CODE: Veronica X (PS2) no PCSX2.",
-    url: "https://github.com/jordansts/cvx-alt-controls",
-  },
-  {
-    nome: "Murderboard",
-    texto: "Quadro investigativo que roda no navegador, publicado no GitHub Pages.",
-    url: "https://jordansts.github.io/detective-board/",
-  },
-];
-
 export const formacao = [
   ["Bacharelado em Sistemas de Informação", "Universidade Federal de Sergipe, desde 2020 (em andamento)"],
   ["Técnico em Desenvolvimento de Sistemas", "SENAI, 2018–2019"],
   ["Inglês avançado (C1)", "EF SET English Certificate"],
   ["Scrum Foundation Professional Certificate", "CertiProf"],
+];
+
+export const tecnologias = [
+  "React / Next.js",
+  "React Native",
+  "TypeScript",
+  "Node.js / NestJS",
+  "C# / .NET",
+  "PostgreSQL",
+  "MongoDB / Redis",
+  "Docker / Kubernetes",
 ];
